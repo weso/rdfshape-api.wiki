@@ -1,4 +1,4 @@
-# Tutorial about using RDFShape
+# How-to use RDFShape to validate RDF
 
 ## Validating RDF
 
