@@ -2,12 +2,12 @@
 
 Possible use cases
 
-* [Validating RDF Data](#Data)
-* [Validating RDf Data with a Schema](#Data+Schema)
-* [Validating a Node in a RDF Graph with a Schema](#Data+Schema+Node)
-* [Conversion between RDF data formats](#Data-Conversions)
-* [Conversion between different Schema formats](#Schema-conversions)
-* [Further information](#Further-info)
+* [Validating RDF Data](#data)
+* [Validating RDf Data with a Schema](#data--schema)
+* [Validating a Node in a RDF Graph with a Schema](#data--schema--node)
+* [Conversion between RDF data formats](#data-conversions)
+* [Conversion between different Schema formats](#schema-conversions)
+* [Further information](#further-info)
 
 ## Data
 
