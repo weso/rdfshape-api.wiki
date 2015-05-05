@@ -1,6 +1,17 @@
-# How-to use RDFShape to validate RDF
+# Basic usage
 
+Possible use cases
+
+* <a href="#Data">Validating RDF Data</a>
+* <a href="#DataSchema">Validating RDf Data with a Schema</a>
+* <a href="#DataSchemaNode">Validating a Node in a RDF Graph with a Schema</a>
+* <a href="#ConvertData">Conversion between different RDF data formats</a>
+* <a href="#ConvertSchema">Conversion between different Schema formats</a>
+
+
+<a name="ValidatingRDF">
 ## Validating RDF
+</a>
 
 If "No Schema" option is selected, RDFShape can act as a simple online RDF validator with the custom options:
 
