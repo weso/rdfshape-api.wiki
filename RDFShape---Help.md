@@ -1,6 +1,8 @@
-# Basic usage
+# Introduction
 
-Possible use cases
+RDFShape is an online tool that can be used for RDF Data validation and conversion.
+
+# Use cases
 
 * [Validating RDF Data](#data)
 * [Validating RDf Data with a Schema](#data--schema)
