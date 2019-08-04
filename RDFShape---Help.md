@@ -2,7 +2,7 @@
 
 RDFShape is an online tool that can be used for RDF Data validation and conversion.
 
-# Use cases
+# Actions
 
 * [Validating RDF Data](#data)
 * [Validating RDf Data with a Schema](#data--schema)
@@ -49,4 +49,4 @@ The available formats are: ShExC (Shape expression compact syntax), and the RDF 
 
 More examples about ShEx can be found [here](http://www.w3.org/2001/sw/wiki/ShEx_Examples)
 
-RDFShape is based on [Shexcala](http://labra.github.io/ShExcala/), a Shape Expressions processor which can be used as a command line tool. 
+RDFShape is based on [SHaclEX](http://github.com/labra/shaclex/), a Shape Expressions processor which can also be used as a command line tool. 
