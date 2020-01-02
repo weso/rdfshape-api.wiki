@@ -1,23 +1,21 @@
 # Introduction
 
-RDFShape is an online tool that can be used for RDF Data validation and conversion.
+RDFShape is an online tool that can be used as an RDF playground. 
 
 # Actions
 
-* [Validating RDF Data](#data)
-* [Validating RDf Data with a Schema](#data--schema)
+* [Validate RDF data with ShEx](#shex)
+* [Validating RDf Data with SHACL](#data--schema)
 * [Validating a Node in a RDF Graph with a Schema](#data--schema--node)
 * [Conversion between RDF data formats](#data-conversions)
 * [Conversion between different Schema formats](#schema-conversions)
 * [Further information](#further-info)
 
-## Data
+## shex
 
-If "No Schema" option is selected, RDFShape can act as a simple online RDF validator with the custom options:
-
-* By URI: Accepts an URI as input
-* By File upload: Accepts an file as input
-* By Input: Accepts a textarea as input
+Validate RDF data with ShEx.
+Examples from Book:
+- [First example](https://tinyurl.com/qk4l86p)
 
 ## Data + Schema
 
