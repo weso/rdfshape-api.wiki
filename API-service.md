@@ -10,3 +10,12 @@ curl http://localhost:8080/api/schema/validate -G --data-urlencode 'data=<x> <p>
 ```
 curl -X POST -F 'data=@data.ttl' -F 'schema=@data.shex' -F 'shapeMap=@data.shapeMap' -F 'triggerMode=ShapeMap' -F 'engine=ShEx' http://localhost:8080/api/schema/validate
 ```
+
+## Wikidata examples
+
+```
+curl --location --request POST 'http://localhost:8080/api/wikidata/validate' \
+--form 'item=<http://www.wikidata.org/entity/Q51602692>' \
+--form 'entitySchema=E11'
+```
+
