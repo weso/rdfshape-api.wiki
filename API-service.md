@@ -15,6 +15,8 @@ curl -X POST -F 'data=@data.ttl' -F 'schema=@data.shex' -F 'shapeMap=@data.shape
 
 The following example attempts to validate a wikidata entity with an entity schema. The parameter `-F` (`--form`) was not used because the `<` symbol has a special symbol for curl, so we had to use `--form-string`.
 
+The following example invokes the validation API to check if item `Q42` (Douglas Adams) validates as `E42` (Author).
+
 ```
 curl -i -X POST -H "Content-type:multipart/form-data" 'http://localhost:8080/api/wikidata/validate' \
                                       --form-string 'item=<http://www.wikidata.org/entity/Q42>' \
