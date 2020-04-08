@@ -17,7 +17,7 @@ The following example attempts to validate a wikidata entity with an entity sche
 
 ```
 curl -i -X POST -H "Content-type:multipart/form-data" 'http://localhost:8080/api/wikidata/validate' \
-                   --form-string 'item=<http://www.wikidata.org/entity/Q51602692>' \
-                   --form-string 'entitySchema=E11'
+                                      --form-string 'item=<http://www.wikidata.org/entity/Q42>' \
+                                      --form-string 'entitySchema=E42'
 ```
 
