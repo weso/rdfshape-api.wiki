@@ -22,4 +22,15 @@ curl -i -X POST -H "Content-type:multipart/form-data" 'http://localhost:8080/api
                                       --form-string 'item=<http://www.wikidata.org/entity/Q42>' \
                                       --form-string 'entitySchema=E42'
 ```
+## Convert RDF data to obtain JSON representation 
 
+The JSON representation follows the format used by the [Cytoscape component](https://github.com/plotly/react-cytoscapejs).
+
+```
+curl -k -i -X POST -H "Content-type:multipart/form-data" 'https://rdfshape.weso.es:8080/api/data/convert' \
+  --form-string 'dataURL=http://tb.plazi.org/GgServer/rdf/9D767B515A0BFFC3C0F7919FF301FC8D' \
+  --form-string 'dataFormatUrl=rdf/xml' --form-string 'targetDataFormat=JSON' \
+```
+
+Notice that as we are querying the [https://rdfshape.weso.es](https://rdfshape.weso.es) service, which requires a SSL connection, 
+we use option `-k`.
