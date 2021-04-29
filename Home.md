@@ -2,4 +2,4 @@
 
 Contents
 
-* [Tutorial](https://github.com/labra/rdfshape/wiki/Tutorial) about how to use RDFShape to validate RDF
+* [Tutorial](https://github.com/weso/rdfshape/wiki/RDFShape---Help) and [examples](https://github.com/weso/rdfshape/wiki/API-service) about how to use RDFShape to validate RDF
