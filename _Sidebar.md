@@ -5,7 +5,7 @@
 
 * API Usage
   - [CLI Interface](https://github.com/weso/rdfshape-api/wiki/CLI-Reference)
-  - [API Tutorial](https://github.com/weso/rdfshape/wiki/RDFShape---Help)
+  - [API Tutorial](https://github.com/weso/rdfshape-api/wiki/API-Quickstart-Tutorial)
   - [Usage examples](https://github.com/weso/rdfshape-api/wiki/API-usage-examples)
 
 * [API Testing](https://github.com/weso/rdfshape-api/wiki/API-Testing)
