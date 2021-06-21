@@ -1,3 +1,2 @@
-By WESO Reseach Group
+WESO Research Group
 
-![WESO logo](https://www.weso.es/images/logo-weso.png)
