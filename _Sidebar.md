@@ -1,5 +1,5 @@
 ## Table of contents
-* API Deployment
+* [API Deployment](https://github.com/weso/rdfshape-api/wiki/API-Deployment)
   - [Manual deployment (SBT)](https://github.com/weso/rdfshape-api/wiki/Deploying-RDFShape-API-(SBT))
   - [Containerized deployment (Docker)](https://github.com/weso/rdfshape-api/wiki/Deploying-RDFShape-API-(Docker))
 
