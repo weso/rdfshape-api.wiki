@@ -12,8 +12,8 @@ If you are willing to consume the API graphically or use it as a playground with
   - [Usage examples](https://github.com/weso/rdfshape/wiki/API-service)
 
 * API Deployment
-  - Manual deployment
-  - Deploying with docker
+  - Manual deployment (SBT)
+  - Containerized deployment (Docker)
 
 * Documentation
   - API Docs
