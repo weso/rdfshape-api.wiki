@@ -1,4 +1,4 @@
-# RDFShape wiki
+# RDFShape API Wiki
 
 The following wiki contains guides on the usage and deployment of RDFShape API. Therefore, this may be useful:
 - From a back-end perspective: you want to consume the API in a machine-readable format.
