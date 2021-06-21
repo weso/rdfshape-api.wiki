@@ -1,0 +1,27 @@
+# Running with Docker
+
+* Use the provided Dockerfile to build rdfshape-client or pull
+  from [Github Container Registry](https://github.com/orgs/weso/packages/container/package/rdfshape-client).
+
+## Building the image
+
+* Simply run `docker build -t {YOUR_IMAGE_NAME} .` from the project folder.
+* No build arguments are required.
+
+## Running containers
+
+* When running a container, you may provide the following environment variables via `--env`:
+    - `PORT` [optional]:
+        - Port where the API is exposed inside the container. Default is 8080.
+    - `USE_HTTPS` [optional]:
+        - Any non-empty value to try to serve via HTTPS, leave undefined for HTTP.
+
+## Serving with HTTPS
+
+Follow the indications [above](https://github.com/weso/rdfshape-api/wiki/_new#running-containers).
+
+## Supported tags
+
+- _:stable_: Stable build updated manually.
+- <_:hashed_tags_>: Automated builds by our CI pipeline. With the latest features uploaded to our repository but lacking
+  internal testing.
