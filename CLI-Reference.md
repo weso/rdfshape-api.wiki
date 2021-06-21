@@ -1,0 +1,13 @@
+# Command Line Interface
+
+## Command Reference
+
+The API's CLI currently supports the following launch-arguments:
+- _--https_ Attempt to serve the API via HTTPS (defaults to false), searching for certificates as specified in the current environment.
+- _-p, --port_  Port in which the API will listen for requests. Values must be in range 1-65535 (defaults to 8080).
+- _--verbose_ Print some additional data as it is processed by the server (defaults to false) 
+- _--version_ Print the version of the program
+- _--help_ Print the help menu
+
+
+
