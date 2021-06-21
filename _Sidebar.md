@@ -13,3 +13,5 @@
 * Documentation
   - [API Docs](https://app.swaggerhub.com/apis/weso/RDFShape/) (Swagger Hub)
   - [Scaladoc](https://www.weso.es/rdfshape-api/api/es/weso/rdfshape/) (Project webpage)
+
+* [About the project's webpage](https://github.com/weso/rdfshape-api/wiki/Webpage-Maintenance)
