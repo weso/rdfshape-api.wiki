@@ -11,5 +11,5 @@
 * [API Testing](https://github.com/weso/rdfshape-api/wiki/API-Testing)
 
 * Documentation
-  - API Docs
-  - Scaladoc
+  - [API Docs](https://app.swaggerhub.com/apis/weso/RDFShape/) (Swagger Hub)
+  - [Scaladoc](https://www.weso.es/rdfshape-api/api/es/weso/rdfshape/) (Project webpage)
