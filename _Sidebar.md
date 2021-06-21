@@ -8,7 +8,7 @@
   - [API Tutorial](https://github.com/weso/rdfshape/wiki/RDFShape---Help)
   - [Usage examples](https://github.com/weso/rdfshape/wiki/API-service)
 
-* API Testing
+* [API Testing](https://github.com/weso/rdfshape-api/wiki/API-Testing)
 
 * Documentation
   - API Docs
