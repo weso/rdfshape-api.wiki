@@ -14,7 +14,7 @@ and execute commands from there.
    compiling the source code, the _sbt shell_ will launch if everything went right.
 3. From this point, you may execute several commands from the sbt shell:
     - `run` for the API to launch and be accessible at [localhost:8080](http://localhost:8080).
-    - `run --help` to see the [help menu](https://github.com/ulitol97/rdfshape-api#help-menu) with further usage
+    - `run --help` to see the help menu with further usage
       information.
 
 ## Binary mode
