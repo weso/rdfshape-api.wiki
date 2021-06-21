@@ -18,7 +18,7 @@
 
 ## Serving with HTTPS
 
-Follow the indications [above](https://github.com/weso/rdfshape-api/wiki/_new#running-containers).
+Follow the indications [above](https://github.com/weso/rdfshape-api/wiki/Deploying-RDFShape-API-(Docker)#running-containers).
 
 ## Supported tags
 
