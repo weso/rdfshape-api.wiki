@@ -15,7 +15,7 @@ The website contents are located:
 In order to create new pages, create a JS file inside _website/src/pages_ for Docusaurus to be aware of its existence and assign them a URL based on their location inside the _pages_ folder.
 
 ### Web docs
-Create new pages using markdown syntax inside the _docs_ folder. These pages will be processed by _mdoc_ and assigned a URL inside /docs by _docusaurus_ when running the task **docs/docusaurusCreateSite** from SBT.
+Create new pages using markdown syntax inside the _docs_ folder. These pages will be processed by _mdoc_ and assigned a URL inside `/docs` by _docusaurus_ when running the task **docs/docusaurusCreateSite** from SBT.
 
 ## Issues while creating the webpage
 
