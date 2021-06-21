@@ -15,6 +15,8 @@ If you are willing to consume the API graphically or use it as a playground with
   - Manual deployment (SBT)
   - Containerized deployment (Docker)
 
+* API Testing
+
 * Documentation
   - API Docs
   - Scaladoc
