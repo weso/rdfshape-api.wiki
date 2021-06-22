@@ -1,7 +1,7 @@
 # Running with Docker
 
 * Use the provided Dockerfile to build RDFShape API images or pull
-  from [Github Container Registry](https://github.com/orgs/weso/packages/container/package/rdfshape-api).
+  from our [container registry](https://github.com/orgs/weso/packages/container/package/rdfshape-api).
 
 ## Building the image
 
