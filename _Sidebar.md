@@ -3,7 +3,7 @@
   - [Manual deployment (SBT)](https://github.com/weso/rdfshape-api/wiki/Deploying-RDFShape-API-(SBT))
   - [Containerized deployment (Docker)](https://github.com/weso/rdfshape-api/wiki/Deploying-RDFShape-API-(Docker))
 
-* [API Usage](https://github.com/weso/rdfshape-api/wiki/API-Usage)
+* API Usage
   - [CLI Interface](https://github.com/weso/rdfshape-api/wiki/CLI-Reference)
   - [API Tutorial](https://github.com/weso/rdfshape-api/wiki/API-Quickstart-Tutorial)
   - [API Usage Examples](https://github.com/weso/rdfshape-api/wiki/API-usage-examples)
