@@ -10,7 +10,7 @@ The API's CLI currently supports the following launch-arguments:
 - _--help_ Print the help menu
 
 ## JVM Custom Arguments
-In case the app is having trouble to generate permalinks due to an SSL issue, try to add the following argument:
+In case the app is having trouble to generate permalinks due to an SSL issue, try adding the following argument:
 - `-Djdk.tls.client.protocols=TLSv1.2`
 
 ## Examples
