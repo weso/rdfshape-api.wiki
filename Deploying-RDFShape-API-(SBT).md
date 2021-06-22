@@ -1,4 +1,4 @@
-# Running locally with SBT
+# Running with SBT
 
 ## Requirements
 
