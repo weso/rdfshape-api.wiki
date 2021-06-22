@@ -9,5 +9,11 @@ The API's CLI currently supports the following launch-arguments:
 - _--version_ Print the version of the program
 - _--help_ Print the help menu
 
+## Examples
+1. Launching RDFShape in port 8081:
+  - `rdfshape -p 8081` 
+2. Launching RDFShape in port 80, try to use the HTTPS configuration from the environment:
+  - `rdfshape -p 80 --https`
+
 
 
