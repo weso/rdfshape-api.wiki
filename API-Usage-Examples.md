@@ -32,5 +32,5 @@ curl -k -i -X POST -H "Content-type:multipart/form-data" 'https://api.rdfshape.w
   --form-string 'dataFormatUrl=rdf/xml' --form-string 'targetDataFormat=JSON' \
 ```
 
-Notice that as we are querying the [https://api.rdfshape.weso.es](https://api.rdfshape.weso.es) service, which requires a SSL connection, 
+Notice that as we are querying the https://api.rdfshape.weso.es service, which requires a SSL connection, 
 we use option `-k`.
