@@ -8,7 +8,9 @@
   - [API Tutorial](https://github.com/weso/rdfshape-api/wiki/API-Quickstart-Tutorial)
   - [API Usage Examples](https://github.com/weso/rdfshape-api/wiki/API-usage-examples)
 
-* [API Testing](https://github.com/weso/rdfshape-api/wiki/API-Testing)
+* API Testing
+  - [Unit tests](https://github.com/weso/rdfshape-api/wiki/Unit-tests)
+  - [Integration tests](https://github.com/weso/rdfshape-api/wiki/Integration-tests)
 
 * Documentation
   - [API Docs](https://app.swaggerhub.com/apis/weso/RDFShape/) (Swagger Hub)
