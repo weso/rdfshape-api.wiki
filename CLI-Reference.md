@@ -9,6 +9,10 @@ The API's CLI currently supports the following launch-arguments:
 - _--version_ Print the version of the program
 - _--help_ Print the help menu
 
+## JVM Custom options
+In case the app is having trouble to generate permalinks due to an SSL issue, try to add the following argument:
+- `-Djdk.tls.client.protocols=TLSv1.2`
+
 ## Examples
 1. Launching RDFShape in port 8081:
   - `rdfshape -p 8081` 
