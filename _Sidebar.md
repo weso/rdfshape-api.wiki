@@ -11,6 +11,7 @@
 * API Testing and Auditing
   - [Unit tests](https://github.com/weso/rdfshape-api/wiki/Unit-tests)
   - [Integration tests](https://github.com/weso/rdfshape-api/wiki/Integration-tests)
+  - [Logs](https://github.com/weso/rdfshape-api/wiki/Logging-system)
 
 * Documentation
   - [API Docs](https://app.swaggerhub.com/apis/weso/RDFShape/) (Swagger Hub)
