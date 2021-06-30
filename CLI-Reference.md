@@ -9,10 +9,6 @@ The API's CLI currently supports the following launch-arguments:
 - `--version` Print the version of the program
 - `--help` Print the help menu
 
-## JVM Custom Arguments
-In case the app is having trouble to generate permalinks due to an SSL issue, try adding the following argument:
-- `-Djdk.tls.client.protocols=TLSv1.2`
-
 ## Verbosity levels
 When using the `-v, --verbose` CLI argument, the following logging messages are shown on console at each time:
 - `No verbose argument` **ERROR** level messages
@@ -20,11 +16,18 @@ When using the `-v, --verbose` CLI argument, the following logging messages are 
 - `-vv` **INFO** level messages and upwards (includes client connections and requests)
 - `-vvv` **DEBUG** level messages and upwards
 
+## JVM Custom Arguments
+In case the app is having trouble to generate permalinks due to an SSL issue, try adding the following argument:
+- `-Djdk.tls.client.protocols=TLSv1.2`
+
 ## Examples
 1. Launching RDFShape in port 8081:
   - `rdfshape -p 8081` 
 2. Launching RDFShape in port 80, try to use the HTTPS configuration from the environment:
   - `rdfshape -p 80 --https`
+
+3. Launching RDFShape in port 8080, with the maximum verbosity level:
+  - `rdfshape -vvv`
 
 
 
