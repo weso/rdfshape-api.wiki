@@ -8,7 +8,7 @@
   - [API Tutorial](https://github.com/weso/rdfshape-api/wiki/API-Quickstart-Tutorial)
   - [API Usage Examples](https://github.com/weso/rdfshape-api/wiki/API-usage-examples)
 
-* API Testing
+* API Testing and Auditing
   - [Unit tests](https://github.com/weso/rdfshape-api/wiki/Unit-tests)
   - [Integration tests](https://github.com/weso/rdfshape-api/wiki/Integration-tests)
 
