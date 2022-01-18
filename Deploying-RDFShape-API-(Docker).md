@@ -5,7 +5,7 @@
 
 ## Building the image
 * Pull from our [container registry](https://github.com/orgs/weso/packages/container/package/rdfshape-api) or... 
-* Use the provided Dockerfile to build @APP_NAME@ images: 
+* Use the provided Dockerfile to build RDFShape API images: 
   1. Run `docker build -t {YOUR_IMAGE_NAME} .` from the project folder.
   > No build arguments are required.
 
