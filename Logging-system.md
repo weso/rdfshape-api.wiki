@@ -11,7 +11,7 @@ This project uses a logging framework provided by two mature libraries:
 The project is configured to use a [Console Appender](http://logback.qos.ch/manual/appenders.html#ConsoleAppender) to log messages to the console, refer to [CLI section](https://github.com/weso/rdfshape-api/wiki/CLI-Reference#verbosity-levels) to configure what is logged to the console via CLI arguments.
 
 ### File log messages
-The project is configured to use a [Rolling File Appender](http://logback.qos.ch/manual/appenders.html#RollingFileAppender) to store all log messages of level **DEBUG** and above inside _.log_ files, whether this messages are verbosely shown on console or not.
+The project is configured to use a [Rolling File Appender](http://logback.qos.ch/manual/appenders.html#RollingFileAppender) to store all log messages of level **INFO** and above inside _.log_ files, whether this messages are shown on console or not.
 
 The logs written to the files:
 - Are located inside a `logs` folder, in the application's execution path. Therefore, make sure you run the app with a user with write access and from a location that is writable.
@@ -19,4 +19,4 @@ The logs written to the files:
 
 ### Adding custom functionality
 
-The project is already configured to work as explained above. For further configuration, check the [logback.groovy](https://github.com/weso/rdfshape-api/blob/master/src/main/resources/logback-configurations/logback.groovy) configuration file or the documentation of each respective library.
+The project is already configured to work as explained above. For further configuration, check the [logback.xml](https://github.com/weso/rdfshape-api/blob/master/modules/server/src/main/resources/logback.xml) configuration file or the documentation of each respective library.
